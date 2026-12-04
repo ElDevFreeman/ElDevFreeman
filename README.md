@@ -1,88 +1,51 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:7C3AED&height=180&section=header&text=Cristopher%20Freeman&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=.NET%20Full-Stack%20Developer&descAlignY=58" alt="Cristopher Freeman" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg">
+  <img alt="Cristopher Freeman, .NET full-stack developer building Libreglot" src="assets/sky-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img alt="Terminal: dotnet run --project Cristopher prints Cristopher Freeman, .NET full-stack developer building Libreglot" src="assets/terminal-light.svg" width="100%">
+</picture>
+
+hey, I'm Cristopher. I'm a **.NET full-stack developer** and I like building apps that run everywhere from a single C# codebase: web, desktop and mobile. Right now most of my time goes into **[Libreglot](https://github.com/ElDevFreeman/Libreglot)**, a free and open-source app to learn languages.
+
+**[LinkedIn](https://www.linkedin.com/in/cristopher-freeman-337995298/)** &nbsp;·&nbsp; **[freemanc.dev@gmail.com](mailto:freemanc.dev@gmail.com)**
+
+<br>
+
+<a href="https://github.com/ElDevFreeman/Libreglot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/libreglot-dark.svg">
+    <img alt="Libreglot's home screen in the Dracula theme, with live numbers: lessons, dictation phrases, words, courses and commits" src="assets/libreglot-light.svg" width="100%">
+  </picture>
+</a>
+
+Most language apps lock the good parts behind a subscription or need a connection all the time. Libreglot is free, works offline and keeps your progress on your device, with an optional account to sync it. The English course follows a continuous story from A1 to B1, there's a French course in progress, and the dictation audio is generated with open-source voices. Under the hood it's Clean Architecture with one shared Blazor UI for the native app (.NET MAUI) and the web (WebAssembly).
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/week-dark.svg">
+  <img alt="My week on GitHub, drawn as a Libreglot dictation exercise" src="assets/week-light.svg" width="100%">
+</picture>
+
+### Other things I've built
+
+<p>
+  <a href="https://github.com/ElDevFreeman/Videogame_Project_University"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-game-dark.svg"><img alt="Roguelite arena shooter: a Brotato-style game built in Godot" src="assets/tile-game-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/ElDevFreeman/DatingApp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-datingapp-dark.svg"><img alt="DatingApp: full-stack app with Angular and ASP.NET Core" src="assets/tile-datingapp-light.svg" width="49%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/ElDevFreeman/10CAppMovilBase"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-android-dark.svg"><img alt="Android app written in Java" src="assets/tile-android-light.svg" width="49%"></picture></a>
+  <a href="https://love-lab-ten.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-lovelab-dark.svg"><img alt="love-lab: small personal web projects on Vercel" src="assets/tile-lovelab-light.svg" width="49%"></picture></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/ElDevFreeman">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7C3AED&center=true&vCenter=true&width=520&lines=Building+cross-platform+apps+with+.NET;Blazor+%C2%B7+.NET+MAUI+%C2%B7+ASP.NET+Core;Offline-first+%26+clean+architecture;Open+source+%E2%9D%A4%EF%B8%8F+free+knowledge" alt="Typing SVG" />
-  </a>
-</p>
+### What I work with
 
-## :wave: About me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Tech stack: C#, .NET, ASP.NET Core, EF Core, Blazor, Angular, TypeScript, Tailwind CSS, .NET MAUI, PostgreSQL, SQLite, Godot" src="assets/stack-light.svg" width="100%">
+</picture>
 
-I'm a **.NET full-stack developer** who enjoys building apps that run everywhere from a single codebase: web, desktop and mobile.
-
-- :rocket: Currently building **[Libreglot](https://github.com/ElDevFreeman/Libreglot)**, a free and open-source language learning app
-- :building_construction: I care about **clean architecture**, **offline-first** design and code that is easy to test
-- :video_game: I also make games with **Godot**
-
-## :star: Featured project
-
-<table>
-  <tr>
-    <td>
-      <h3><a href="https://github.com/ElDevFreeman/Libreglot">Libreglot</a></h3>
-      <p><b>Free knowledge for every language.</b> A free, open-source app to learn languages with dictation, grammar lessons, mini-games and progress tracking (XP, levels and streaks).</p>
-      <ul>
-        <li>One Blazor UI that runs as a <b>native app</b> (.NET MAUI: Android, iOS, Windows, macOS) and on the <b>web</b> (Blazor WebAssembly)</li>
-        <li>Works <b>offline</b> and syncs progress across devices with an account</li>
-        <li>160 story-driven units (A1 to B1), with audio generated by open-source TTS voices</li>
-        <li>Clean Architecture · EF Core (SQLite + PostgreSQL) · ASP.NET Identity · xUnit</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
-        <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor" />
-        <img src="https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET MAUI" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat-square" alt="AGPL-3.0" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-## :hammer_and_wrench: Tech stack
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,java,html,css&perline=8" alt="Languages" />
-  </a>
-  <br />
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=angular,tailwind,androidstudio,godot,postgres,sqlite&perline=8" alt="Frameworks and databases" />
-  </a>
-  <br />
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,vercel,windows&perline=8" alt="Tools" />
-  </a>
-</p>
-
-## :file_folder: Other projects
-
-| Project | Description | Tech |
-| --- | --- | --- |
-| [Videogame_Project_University](https://github.com/ElDevFreeman/Videogame_Project_University) | A Brotato-style roguelite arena shooter | Godot · GDScript |
-| [DatingApp](https://github.com/ElDevFreeman/DatingApp) | Full-stack app built with an Angular SPA and an ASP.NET Core API | Angular · ASP.NET Core |
-| [10CAppMovilBase](https://github.com/ElDevFreeman/10CAppMovilBase) | Android mobile app | Java · Android |
-| [love-lab](https://github.com/ElDevFreeman/love-lab) | Small personal web projects · [live demo](https://love-lab-ten.vercel.app) | HTML · CSS · JS |
-
-## :seedling: Right now
-
-- :books: Adding new courses and languages to Libreglot
-- :handshake: Open to collaborating on open-source and .NET projects
-- :speech_balloon: Ask me about Blazor, .NET MAUI or offline-first apps
-
-## :mailbox: Get in touch
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/cristopher-freeman-337995298/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:freemanc.dev@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
-  &nbsp;
-  <a href="https://github.com/ElDevFreeman"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
-</p>
-
-<p align="center"><sub>:email: freemanc.dev@gmail.com</sub></p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:512BD4&height=100&section=footer" alt="" />
-</p>
+<p align="center"><sub>every graphic here is a hand-rolled SVG, regenerated daily by <a href="scripts/generate.cs">one C# script</a></sub></p>

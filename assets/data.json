@@ -1,0 +1,92 @@
+{
+  "libreglot": {
+    "stars": 0,
+    "commits": 72,
+    "lastCommit": {
+      "message": "Windows: fall back to offline SAPI dictation when the online speech service doesn't answer (Recognize: Unknown)",
+      "date": "2026-12-04T22:15:14Z"
+    },
+    "languages": {
+      "C#": 601987,
+      "HTML": 380947,
+      "JavaScript": 59411,
+      "CSS": 18032,
+      "Inno Setup": 2336,
+      "Dockerfile": 540
+    },
+    "courses": [
+      {
+        "code": "en",
+        "name": "Inglés",
+        "native": "Español",
+        "title": "Inglés para hispanohablantes",
+        "greeting": "Let's practice English!",
+        "description": "Escucha diálogos al estilo de las series, aprende gramática y diviértete con minijuegos.",
+        "lessons": 84,
+        "dictation": 637,
+        "words": 3063,
+        "sentences": 494
+      },
+      {
+        "code": "fr",
+        "name": "Francés",
+        "native": "Español",
+        "title": "Francés para hispanohablantes",
+        "greeting": "On pratique le français ?",
+        "description": "Acompaña a Lucía en su año en Lyon: diálogos al estilo de las series, gramática clara y minijuegos.",
+        "lessons": 40,
+        "dictation": 312,
+        "words": 432,
+        "sentences": 240
+      }
+    ]
+  },
+  "activity": {
+    "today": "2026-12-04",
+    "days": {
+      "2026-11-20": 1,
+      "2026-11-24": 1,
+      "2026-12-01": 17,
+      "2026-12-02": 17,
+      "2026-12-03": 25,
+      "2026-12-04": 13
+    },
+    "repos7": {
+      "Libreglot": 72
+    }
+  },
+  "repos": {
+    "10CAppMovilBase": {
+      "language": "Java",
+      "pushed": "2026-02-25T15:57:01Z"
+    },
+    "AWP10C": {
+      "language": "C#",
+      "pushed": "2026-03-06T01:00:42Z"
+    },
+    "DatingApp": {
+      "language": "C#",
+      "pushed": "2026-08-25T13:05:44Z"
+    },
+    "ElDevFreeman": {
+      "language": null,
+      "pushed": "2026-12-04T23:16:15Z"
+    },
+    "Libreglot": {
+      "language": "C#",
+      "pushed": "2026-12-04T22:22:39Z"
+    },
+    "love-lab": {
+      "language": "HTML",
+      "pushed": "2026-08-14T03:14:49Z"
+    },
+    "PracticeCSharp": {
+      "language": "C#",
+      "pushed": "2026-11-24T21:28:51Z"
+    },
+    "Videogame_Project_University": {
+      "language": "GDScript",
+      "pushed": "2026-01-30T06:22:01Z"
+    }
+  }
+}
