@@ -3,14 +3,9 @@
   <img alt="Cristopher Freeman, .NET full-stack developer building Libreglot" src="assets/sky-light.svg" width="100%">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <img alt="Terminal: dotnet run --project Cristopher prints Cristopher Freeman, .NET full-stack developer building Libreglot" src="assets/terminal-light.svg" width="100%">
-</picture>
+<br>
 
 hey, I'm Cristopher. I'm a **.NET full-stack developer** and I like building apps that run everywhere from a single C# codebase: web, desktop and mobile. Right now most of my time goes into **[Libreglot](https://github.com/ElDevFreeman/Libreglot)**, a free and open-source app to learn languages.
-
-**[LinkedIn](https://www.linkedin.com/in/cristopher-freeman-337995298/)** &nbsp;·&nbsp; **[freemanc.dev@gmail.com](mailto:freemanc.dev@gmail.com)**
 
 <br>
 
@@ -27,25 +22,42 @@ Most language apps lock the good parts behind a subscription or need a connectio
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/week-dark.svg">
-  <img alt="My week on GitHub, drawn as a Libreglot dictation exercise" src="assets/week-light.svg" width="100%">
+  <img alt="My week on GitHub as terminal output: commits per day and current streak" src="assets/week-light.svg" width="100%">
 </picture>
 
 ### Other things I've built
 
 <p>
-  <a href="https://github.com/ElDevFreeman/Videogame_Project_University"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-game-dark.svg"><img alt="Roguelite arena shooter: a Brotato-style game built in Godot" src="assets/tile-game-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/ElDevFreeman/DatingApp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-datingapp-dark.svg"><img alt="DatingApp: full-stack app with Angular and ASP.NET Core" src="assets/tile-datingapp-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/ElDevFreeman/RumboKit.Web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rumbokit-dark.svg"><img alt="RumboKit: travel-agency site kit with bookings, PayPal deposits, Google sign-in and an admin panel" src="assets/project-rumbokit-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/ElDevFreeman/Sparta"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sparta-dark.svg"><img alt="Sparta: multi-tenant platform for gym chains with JWT, six roles and QR check-in" src="assets/project-sparta-light.svg" width="49%"></picture></a>
 </p>
 <p>
-  <a href="https://github.com/ElDevFreeman/10CAppMovilBase"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-android-dark.svg"><img alt="Android app written in Java" src="assets/tile-android-light.svg" width="49%"></picture></a>
-  <a href="https://love-lab-ten.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-lovelab-dark.svg"><img alt="love-lab: small personal web projects on Vercel" src="assets/tile-lovelab-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/ElDevFreeman/Eskola"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-escool-dark.svg"><img alt="EsCool: school management system built as a modular monolith on .NET Aspire" src="assets/project-escool-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/ElDevFreeman/ComplianceControlCenterDash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ccc-dark.svg"><img alt="Compliance Control Center: OEA and CTPAT customs-compliance tracker with live collaboration" src="assets/project-ccc-light.svg" width="49%"></picture></a>
 </p>
 
 ### What I work with
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="Tech stack: C#, .NET, ASP.NET Core, EF Core, Blazor, Angular, TypeScript, Tailwind CSS, .NET MAUI, PostgreSQL, SQLite, Godot" src="assets/stack-light.svg" width="100%">
-</picture>
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cs,dotnet,ts,java,html,css&perline=6" alt="C#, .NET, TypeScript, Java, HTML, CSS" /></a>
+  <br />
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=angular,tailwind,androidstudio,godot,postgres,sqlite&perline=6" alt="Angular, Tailwind CSS, Android Studio, Godot, PostgreSQL, SQLite" /></a>
+  <br />
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,vercel,windows&perline=6" alt="Git, GitHub, Visual Studio, VS Code, Vercel, Windows" /></a>
+</p>
 
-<p align="center"><sub>every graphic here is a hand-rolled SVG, regenerated daily by <a href="scripts/generate.cs">one C# script</a></sub></p>
+### :mailbox: Get in touch
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/cristopher-freeman-337995298/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:freemanc.dev@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
+  &nbsp;
+  <a href="https://github.com/ElDevFreeman"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+</p>
+
+<p align="center"><sub>:email: freemanc.dev@gmail.com</sub></p>
+
+<br>
+
+<p align="center"><sub>the cards above are hand-rolled SVGs, regenerated daily by <a href="scripts/generate.cs">one C# script</a></sub></p>
