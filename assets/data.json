@@ -1,17 +1,19 @@
 {
   "libreglot": {
-    "stars": 0,
-    "commits": 72,
+    "stars": 1,
+    "commits": 95,
     "lastCommit": {
-      "message": "Windows: fall back to offline SAPI dictation when the online speech service doesn't answer (Recognize: Unknown)",
-      "date": "2026-12-04T22:15:14Z"
+      "message": "feat(layout): widen game, exercise and legal content on large displays",
+      "date": "2026-12-09T16:00:21Z"
     },
     "languages": {
-      "C#": 601987,
-      "HTML": 380947,
-      "JavaScript": 59411,
-      "CSS": 18032,
+      "C#": 696725,
+      "HTML": 445655,
+      "CSS": 255259,
+      "JavaScript": 73842,
+      "Python": 7098,
       "Inno Setup": 2336,
+      "PowerShell": 1398,
       "Dockerfile": 540
     },
     "courses": [
@@ -22,10 +24,10 @@
         "title": "Inglés para hispanohablantes",
         "greeting": "Let's practice English!",
         "description": "Escucha diálogos al estilo de las series, aprende gramática y diviértete con minijuegos.",
-        "lessons": 84,
-        "dictation": 637,
-        "words": 3063,
-        "sentences": 494
+        "lessons": 164,
+        "dictation": 1277,
+        "words": 3635,
+        "sentences": 974
       },
       {
         "code": "fr",
@@ -42,17 +44,19 @@
     ]
   },
   "activity": {
-    "today": "2026-12-08",
+    "today": "2026-12-09",
     "days": {
       "2026-11-20": 2,
       "2026-11-24": 2,
       "2026-12-01": 17,
       "2026-12-02": 17,
       "2026-12-03": 25,
-      "2026-12-04": 13
+      "2026-12-04": 19,
+      "2026-12-08": 8,
+      "2026-12-09": 9
     },
     "repos7": {
-      "Libreglot": 55
+      "Libreglot": 61
     }
   },
   "repos": {
@@ -74,11 +78,11 @@
     },
     "ElDevFreeman": {
       "language": "C#",
-      "pushed": "2026-12-07T19:43:32Z"
+      "pushed": "2026-12-08T18:35:44Z"
     },
     "Libreglot": {
       "language": "C#",
-      "pushed": "2026-12-04T22:22:39Z"
+      "pushed": "2026-12-09T16:13:37Z"
     },
     "LoversApps": {
       "language": "HTML",
