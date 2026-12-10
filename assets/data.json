@@ -1,17 +1,17 @@
 {
   "libreglot": {
     "stars": 1,
-    "commits": 95,
+    "commits": 105,
     "lastCommit": {
-      "message": "feat(layout): widen game, exercise and legal content on large displays",
-      "date": "2026-12-09T16:00:21Z"
+      "message": "feat(practice): auto-play phrases, song shortcuts and swipes, fit memory board to screen",
+      "date": "2026-12-10T19:37:37Z"
     },
     "languages": {
-      "C#": 696725,
-      "HTML": 445655,
-      "CSS": 255259,
-      "JavaScript": 73842,
-      "Python": 7098,
+      "C#": 760238,
+      "HTML": 503027,
+      "CSS": 258531,
+      "JavaScript": 109420,
+      "Python": 26953,
       "Inno Setup": 2336,
       "PowerShell": 1398,
       "Dockerfile": 540
@@ -24,10 +24,10 @@
         "title": "Inglés para hispanohablantes",
         "greeting": "Let's practice English!",
         "description": "Escucha diálogos al estilo de las series, aprende gramática y diviértete con minijuegos.",
-        "lessons": 164,
-        "dictation": 1277,
-        "words": 3635,
-        "sentences": 974
+        "lessons": 174,
+        "dictation": 1357,
+        "words": 3675,
+        "sentences": 1034
       },
       {
         "code": "fr",
@@ -44,7 +44,7 @@
     ]
   },
   "activity": {
-    "today": "2026-12-09",
+    "today": "2026-12-10",
     "days": {
       "2026-11-20": 2,
       "2026-11-24": 2,
@@ -53,10 +53,11 @@
       "2026-12-03": 25,
       "2026-12-04": 19,
       "2026-12-08": 8,
-      "2026-12-09": 9
+      "2026-12-09": 13,
+      "2026-12-10": 6
     },
     "repos7": {
-      "Libreglot": 61
+      "Libreglot": 46
     }
   },
   "repos": {
@@ -78,11 +79,11 @@
     },
     "ElDevFreeman": {
       "language": "C#",
-      "pushed": "2026-12-08T18:35:44Z"
+      "pushed": "2026-12-09T21:10:07Z"
     },
     "Libreglot": {
       "language": "C#",
-      "pushed": "2026-12-09T16:13:37Z"
+      "pushed": "2026-12-10T19:52:05Z"
     },
     "LoversApps": {
       "language": "HTML",
