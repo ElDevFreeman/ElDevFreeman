@@ -1,16 +1,16 @@
 {
   "libreglot": {
     "stars": 1,
-    "commits": 118,
+    "commits": 125,
     "lastCommit": {
-      "message": "feat(audio): generate en-es voice clips for B2 units 11-80 and the new cast",
-      "date": "2026-12-12T07:54:03Z"
+      "message": "fix: align live answer colors with the checkers, guard fast Enter and late input, harden the guided tour",
+      "date": "2026-12-16T00:43:06Z"
     },
     "languages": {
-      "C#": 761621,
-      "HTML": 504735,
-      "CSS": 260854,
-      "JavaScript": 112498,
+      "C#": 794236,
+      "HTML": 518590,
+      "CSS": 261820,
+      "JavaScript": 123826,
       "Python": 26953,
       "Inno Setup": 2336,
       "PowerShell": 1398,
@@ -44,7 +44,7 @@
     ]
   },
   "activity": {
-    "today": "2026-12-14",
+    "today": "2026-12-15",
     "days": {
       "2026-11-20": 2,
       "2026-11-24": 2,
@@ -56,10 +56,11 @@
       "2026-12-09": 13,
       "2026-12-10": 12,
       "2026-12-11": 4,
-      "2026-12-12": 1
+      "2026-12-12": 1,
+      "2026-12-15": 6
     },
     "repos7": {
-      "Libreglot": 38
+      "Libreglot": 36
     }
   },
   "repos": {
@@ -81,11 +82,11 @@
     },
     "ElDevFreeman": {
       "language": "C#",
-      "pushed": "2026-12-13T21:44:51Z"
+      "pushed": "2026-12-15T01:55:40Z"
     },
     "Libreglot": {
       "language": "C#",
-      "pushed": "2026-12-12T08:09:16Z"
+      "pushed": "2026-12-16T00:59:04Z"
     },
     "LoversApps": {
       "language": "HTML",
