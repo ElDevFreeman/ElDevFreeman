@@ -1,16 +1,16 @@
 {
   "libreglot": {
     "stars": 1,
-    "commits": 128,
+    "commits": 150,
     "lastCommit": {
-      "message": "feat(songs): listen-only lines in other languages and English share in search",
-      "date": "2026-12-16T16:14:55Z"
+      "message": "docs(odd): record subtitle-improvements T2 commit",
+      "date": "2026-12-17T01:35:49Z"
     },
     "languages": {
-      "C#": 805545,
-      "HTML": 540402,
+      "C#": 1180093,
+      "HTML": 638268,
       "CSS": 262856,
-      "JavaScript": 123826,
+      "JavaScript": 133739,
       "Python": 26953,
       "Inno Setup": 2336,
       "PowerShell": 1398,
@@ -44,7 +44,7 @@
     ]
   },
   "activity": {
-    "today": "2026-12-16",
+    "today": "2026-12-17",
     "days": {
       "2026-11-20": 2,
       "2026-11-24": 2,
@@ -58,10 +58,10 @@
       "2026-12-11": 4,
       "2026-12-12": 1,
       "2026-12-15": 6,
-      "2026-12-16": 3
+      "2026-12-16": 25
     },
     "repos7": {
-      "Libreglot": 26
+      "Libreglot": 36
     }
   },
   "repos": {
@@ -83,11 +83,11 @@
     },
     "ElDevFreeman": {
       "language": "C#",
-      "pushed": "2026-12-16T02:24:13Z"
+      "pushed": "2026-12-16T17:19:34Z"
     },
     "Libreglot": {
       "language": "C#",
-      "pushed": "2026-12-16T16:30:20Z"
+      "pushed": "2026-12-17T01:53:25Z"
     },
     "LoversApps": {
       "language": "HTML",
