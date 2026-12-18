@@ -1,14 +1,14 @@
 {
   "libreglot": {
     "stars": 1,
-    "commits": 150,
+    "commits": 157,
     "lastCommit": {
-      "message": "docs(odd): record subtitle-improvements T2 commit",
-      "date": "2026-12-17T01:35:49Z"
+      "message": "docs(odd): record song-sync T4 commit",
+      "date": "2026-12-17T17:11:47Z"
     },
     "languages": {
-      "C#": 1180093,
-      "HTML": 638268,
+      "C#": 1220770,
+      "HTML": 640770,
       "CSS": 262856,
       "JavaScript": 133739,
       "Python": 26953,
@@ -44,7 +44,7 @@
     ]
   },
   "activity": {
-    "today": "2026-12-17",
+    "today": "2026-12-18",
     "days": {
       "2026-11-20": 2,
       "2026-11-24": 2,
@@ -58,10 +58,11 @@
       "2026-12-11": 4,
       "2026-12-12": 1,
       "2026-12-15": 6,
-      "2026-12-16": 25
+      "2026-12-16": 25,
+      "2026-12-17": 7
     },
     "repos7": {
-      "Libreglot": 36
+      "Libreglot": 39
     }
   },
   "repos": {
@@ -83,11 +84,11 @@
     },
     "ElDevFreeman": {
       "language": "C#",
-      "pushed": "2026-12-16T17:19:34Z"
+      "pushed": "2026-12-17T13:13:23Z"
     },
     "Libreglot": {
       "language": "C#",
-      "pushed": "2026-12-17T01:53:25Z"
+      "pushed": "2026-12-17T17:26:23Z"
     },
     "LoversApps": {
       "language": "HTML",
