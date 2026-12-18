@@ -1,22 +1,22 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg">
-  <img alt="Cristopher Freeman, .NET full-stack developer building Libreglot" src="assets/sky-light.svg" width="100%">
+  <img alt="Cristopher Freeman, .NET full-stack developer building OpenGlot" src="assets/sky-light.svg" width="100%">
 </picture>
 
 <br>
 
-hey, I'm Cristopher. I'm a **.NET full-stack developer** and I like building apps that run everywhere from a single C# codebase: web, desktop and mobile. Right now most of my time goes into **[Libreglot](https://github.com/ElDevFreeman/Libreglot)**, a free and open-source app to learn languages.
+hey, I'm Cristopher. I'm a **.NET full-stack developer** and I like building apps that run everywhere from a single C# codebase: web, desktop and mobile. Right now most of my time goes into **[OpenGlot](https://github.com/ElDevFreeman/OpenGlot)**, a free and open-source app to learn languages.
 
 <br>
 
-<a href="https://github.com/ElDevFreeman/Libreglot">
+<a href="https://github.com/ElDevFreeman/OpenGlot">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/libreglot-dark.svg">
-    <img alt="Libreglot's home screen in the Dracula theme, with live numbers: lessons, dictation phrases, words, courses and commits" src="assets/libreglot-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/OpenGlot-dark.svg">
+    <img alt="OpenGlot's home screen in the Dracula theme, with live numbers: lessons, dictation phrases, words, courses and commits" src="assets/OpenGlot-light.svg" width="100%">
   </picture>
 </a>
 
-Most language apps lock the good parts behind a subscription or need a connection all the time. Libreglot is free, works offline and keeps your progress on your device, with an optional account to sync it. The English course follows a continuous story from A1 to B1, there's a French course in progress, and the dictation audio is generated with open-source voices. Under the hood it's Clean Architecture with one shared Blazor UI for the native app (.NET MAUI) and the web (WebAssembly).
+Most language apps lock the good parts behind a subscription or need a connection all the time. OpenGlot is free, works offline and keeps your progress on your device, with an optional account to sync it. The English course follows a continuous story from A1 to B1, there's a French course in progress, and the dictation audio is generated with open-source voices. Under the hood it's Clean Architecture with one shared Blazor UI for the native app (.NET MAUI) and the web (WebAssembly).
 
 <br>
 
